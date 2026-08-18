@@ -3,6 +3,13 @@ name = "rs-longs2ints"
 version = "0.1.0"
 edition = "2024"
 
+description = "Converts the raw 64-bit integers to raw 32-bit integers"
+license = "Apache-2.0"
+repository = "https://github.com/takanoriyanagitani/rs-longs2ints"
+homepage = "https://github.com/takanoriyanagitani/rs-longs2ints"
+documentation = "https://docs.rs/rs-longs2ints/latest"
+keywords = ["converter", "i64", "i32", "binary"]
+
 exclude = [
 ]
 
